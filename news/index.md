@@ -1,6 +1,13 @@
 # Changelog
 
+## RANN (development version)
+
+- Force native routines to be called via registered symbols (fixes
+  R-devel check NOTE).
+
 ## RANN 2.6.3
+
+CRAN release: 2026-08-24
 
 - Replace deprecated special argument names in
   [`structure()`](https://rdrr.io/r/base/structure.html) calls for

@@ -18,6 +18,9 @@ functionality using the L1 (Manhattan, taxicab) metric.
 
 Authors:
 
+- Gregory Jefferis <jefferis@gmail.com>
+  ([ORCID](https://orcid.org/0000-0002-0587-9355))
+
 - Samuel E. Kemp
 
 - Sunil Arya ([ORCID](https://orcid.org/0000-0003-0939-4192))
