@@ -1,3 +1,8 @@
+# RANN (development version)
+
+* Force native routines to be called via registered symbols (fixes R-devel check
+  NOTE).
+
 # RANN 2.6.3
 
 * Replace deprecated special argument names in `structure()` calls for R-devel.

@@ -1,7 +1,7 @@
 Package: RANN
 Title: Fast Nearest Neighbour Search (Wraps ANN Library) Using
     L2 Metric
-Version: 2.6.3
+Version: 2.6.3.9000
 Authors@R: c(
     person("Gregory","Jefferis", email="jefferis@gmail.com", 
       role = c("aut", "cre"), comment = c(ORCID = "0000-0002-0587-9355")),
@@ -30,4 +30,4 @@ BugReports: https://github.com/jefferislab/RANN/issues
 Suggests:
     testthat
 Encoding: UTF-8
-RoxygenNote: 7.3.3
+Config/roxygen2/version: 8.1.0
