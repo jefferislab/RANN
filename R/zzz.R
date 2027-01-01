@@ -1,2 +1,2 @@
-#' @useDynLib RANN
+#' @useDynLib RANN, .registration = TRUE
 NULL

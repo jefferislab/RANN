@@ -103,7 +103,7 @@ nn2 <- function(data, query=data, k=min(10,nrow(data)),treetype=c("kd","bd"),
   # void get_NN_2Set(double *data, double *query, int *D, int *ND, int *NQ, int *K, double *EPS,
   # int *nn_index, double *distances)
   
-  results <- .C("get_NN_2Set",
+  results <- .C(get_NN_2Set,
                 as.double(data),
                 as.double(query),
                 as.integer(dimension),
@@ -115,7 +115,7 @@ nn2 <- function(data, query=data, k=min(10,nrow(data)),treetype=c("kd","bd"),
                 as.integer(treetype=="bd"), 
                 as.double(radius*radius),
                 nn.idx   = integer(k*NQ),
-                nn       = double(k*NQ), PACKAGE="RANN")
+                nn       = double(k*NQ))
   
   # now put the returned vectors into (nq x k) arrays
   nn.indexes=matrix(results$nn.idx,ncol=k,byrow=TRUE)
